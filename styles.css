@@ -30,7 +30,7 @@ a { color: inherit; }
 .language-toggle .is-active { opacity: 1; color: var(--red); }
 .menu-toggle { display: none; }
 .hero { min-height: min(850px, 100svh); height: 790px; max-height: 930px; position: relative; overflow: hidden; display: flex; align-items: flex-end; background: #090909; }
-.hero-photo { position: absolute; inset: 0; background-image: url('assets/band-cover.webp'); background-size: cover; background-position: center 60%; filter: grayscale(1) contrast(1.13) brightness(.67); transform: scale(1.015); }
+.hero-photo { position: absolute; inset: 0; background-image: url('assets/band-cover.jpg'); background-size: cover; background-position: center 60%; filter: grayscale(1) contrast(1.13) brightness(.67); transform: scale(1.015); }
 .hero-shade { position:absolute; inset:0; background: linear-gradient(90deg, rgba(0,0,0,.78) 0%, rgba(0,0,0,.34) 49%, rgba(0,0,0,.08) 100%), linear-gradient(0deg, rgba(0,0,0,.84) 0%, transparent 54%, rgba(0,0,0,.30) 100%); }
 .hero-content { position: relative; z-index: 2; width: min(92%, 1250px); margin: 0 auto; padding: 160px 0 72px; }
 .eyebrow, .micro-label { margin: 0 0 18px; color: var(--red); font: 600 10px var(--mono); letter-spacing: .16em; text-transform: uppercase; }
